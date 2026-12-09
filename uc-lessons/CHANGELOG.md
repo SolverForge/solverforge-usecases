@@ -1,6 +1,14 @@
 # Changelog
 
 All notable changes to this use case are documented in this file.
+## [3.0.7](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-lessons@3.0.6...solverforge-lessons@3.0.7) (2026-12-09)
+
+
+### Bug Fixes
+
+* **lessons:** target SolverForge 0.32.1 ([29f4d9e](https://github.com/SolverForge/solverforge-usecases/commit/29f4d9e9ac646f578c5195d4de578ce5f936ac84))
+
+
 ## [3.0.6](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-lessons@3.0.5...solverforge-lessons@3.0.6) (2026-11-18)
 
 
