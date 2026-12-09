@@ -1,6 +1,15 @@
 # Changelog
 
 All notable changes to this use case are documented in this file.
+## [0.3.7](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-flightcrew@0.3.6...solverforge-flightcrew@0.3.7) (2026-12-09)
+
+
+### Bug Fixes
+
+* **e2e:** install Playwright 1.65.1 so browser checks run on Ubuntu 26.04 ([3e0e5f7](https://github.com/SolverForge/solverforge-usecases/commit/3e0e5f7f71d4cb4d2cf3d76d029fd99d690cafb9))
+* **flightcrew:** target SolverForge 0.32.1 ([1057003](https://github.com/SolverForge/solverforge-usecases/commit/1057003805ba0cf608f0943c4d8103b81f6aaae4))
+
+
 ## [0.3.6](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-flightcrew@0.3.5...solverforge-flightcrew@0.3.6) (2026-11-18)
 
 
