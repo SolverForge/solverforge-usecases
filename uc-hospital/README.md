@@ -56,7 +56,7 @@ make help
 - Package: `solverforge-hospital`; version is declared in `Cargo.toml`
 - Release binary: `solverforge-hospital`
 - Rust: `1.95`
-- SolverForge runtime: `solverforge` `0.31.2`
+- SolverForge runtime: `solverforge` `0.32.1`
 - Browser UI assets: `solverforge-ui` `0.9.1`
 - Scaffold metadata: `solverforge-cli` `2.2.2` in `solverforge.app.toml`
 
