@@ -1,6 +1,15 @@
 # Changelog
 
 All notable changes to this use case are documented in this file.
+## [4.0.4](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-furnace@4.0.3...solverforge-furnace@4.0.4) (2026-12-09)
+
+
+### Bug Fixes
+
+* **e2e:** install Playwright 1.65.1 so browser checks run on Ubuntu 26.04 ([3e0e5f7](https://github.com/SolverForge/solverforge-usecases/commit/3e0e5f7f71d4cb4d2cf3d76d029fd99d690cafb9))
+* **furnace:** target SolverForge 0.32.1 ([7e3e5b8](https://github.com/SolverForge/solverforge-usecases/commit/7e3e5b85a6021d3889732d99c36a268cfc8699d9))
+
+
 ## [4.0.3](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-furnace@4.0.2...solverforge-furnace@4.0.3) (2026-11-18)
 
 
