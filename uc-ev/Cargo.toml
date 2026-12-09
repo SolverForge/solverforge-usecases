@@ -1,6 +1,6 @@
 [package]
 name = "solverforge-ev"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.95"
 description = "Electric-van delivery routing with charging stops, built with SolverForge"
