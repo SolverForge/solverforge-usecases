@@ -1,6 +1,14 @@
 # Changelog
 
 All notable changes to this use case are documented in this file.
+## [3.0.8](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-deliveries@3.0.7...solverforge-deliveries@3.0.8) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deliveries:** target SolverForge 0.32.1 ([694d3b7](https://github.com/SolverForge/solverforge-usecases/commit/694d3b78454016322f5868ed6ebb547f91767f84))
+
+
 ## [3.0.7](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-deliveries@3.0.6...solverforge-deliveries@3.0.7) (2026-11-18)
 
 
