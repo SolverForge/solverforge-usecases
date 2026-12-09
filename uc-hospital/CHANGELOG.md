@@ -1,6 +1,14 @@
 # Changelog
 
 All notable changes to this use case are documented in this file.
+## [3.0.7](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-hospital@3.0.6...solverforge-hospital@3.0.7) (2026-12-09)
+
+
+### Bug Fixes
+
+* **hospital:** target SolverForge 0.32.1 ([9bd2813](https://github.com/SolverForge/solverforge-usecases/commit/9bd2813a9fb80e86970e5fb5f4d64686fdc2ebb6))
+
+
 ## [3.0.6](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-hospital@3.0.5...solverforge-hospital@3.0.6) (2026-11-18)
 
 
