@@ -1,6 +1,15 @@
 # Changelog
 
 All notable changes to this use case are documented in this file.
+## [0.3.6](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-orders@0.3.5...solverforge-orders@0.3.6) (2026-12-09)
+
+
+### Bug Fixes
+
+* **e2e:** install Playwright 1.65.1 so browser checks run on Ubuntu 26.04 ([3e0e5f7](https://github.com/SolverForge/solverforge-usecases/commit/3e0e5f7f71d4cb4d2cf3d76d029fd99d690cafb9))
+* **orders:** target SolverForge 0.32.1 ([1e37039](https://github.com/SolverForge/solverforge-usecases/commit/1e37039503442f7f54f5baca0ea4eefe6cf414c4))
+
+
 ## [0.3.5](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-orders@0.3.4...solverforge-orders@0.3.5) (2026-11-18)
 
 
