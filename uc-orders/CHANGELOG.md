@@ -1,6 +1,14 @@
 # Changelog
 
 All notable changes to this use case are documented in this file.
+## [0.3.7](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-orders@0.3.6...solverforge-orders@0.3.7) (2026-12-10)
+
+
+### Bug Fixes
+
+* **orders:** target SolverForge 0.32.2 ([48fc16a](https://github.com/SolverForge/solverforge-usecases/commit/48fc16a9d91917f3cfabf23455beddcc1cf56863))
+
+
 ## [0.3.6](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-orders@0.3.5...solverforge-orders@0.3.6) (2026-12-09)
 
 
