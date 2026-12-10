@@ -1,6 +1,14 @@
 # Changelog
 
 All notable changes to this use case are documented in this file.
+## [0.1.2](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-ev@0.1.1...solverforge-ev@0.1.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* **ev:** target SolverForge 0.32.2 ([da2cb4f](https://github.com/SolverForge/solverforge-usecases/commit/da2cb4f167dfc3a5f2320373ffce91d7a5b7622b))
+
+
 ## [0.1.1](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-ev@0.1.0...solverforge-ev@0.1.1) (2026-12-09)
 
 
