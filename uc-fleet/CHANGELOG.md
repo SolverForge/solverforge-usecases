@@ -1,6 +1,14 @@
 # Changelog
 
 All notable changes to this use case are documented in this file.
+## [0.2.7](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-fleet@0.2.6...solverforge-fleet@0.2.7) (2026-12-10)
+
+
+### Bug Fixes
+
+* **fleet:** target SolverForge 0.32.2 ([75e86f9](https://github.com/SolverForge/solverforge-usecases/commit/75e86f99ff741e2977cb5151e79739d5e49afe91))
+
+
 ## [0.2.6](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-fleet@0.2.5...solverforge-fleet@0.2.6) (2026-12-09)
 
 
