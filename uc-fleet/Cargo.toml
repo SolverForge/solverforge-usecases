@@ -12,8 +12,8 @@ name = "solverforge-fleet"
 path = "src/main.rs"
 
 [dependencies]
-solverforge = { version = "0.32.1", features = ["serde", "console", "verbose-logging"] }
-solverforge-core = "0.32.1"
+solverforge = { version = "0.32.2", features = ["serde", "console", "verbose-logging"] }
+solverforge-core = "0.32.2"
 solverforge-ui = "0.9.1"
 # Web server
 axum = "0.8.9"
