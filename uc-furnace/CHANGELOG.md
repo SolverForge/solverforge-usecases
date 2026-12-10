@@ -1,6 +1,14 @@
 # Changelog
 
 All notable changes to this use case are documented in this file.
+## [4.0.5](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-furnace@4.0.4...solverforge-furnace@4.0.5) (2026-12-10)
+
+
+### Bug Fixes
+
+* **furnace:** target SolverForge 0.32.2 ([444e58a](https://github.com/SolverForge/solverforge-usecases/commit/444e58a59bdd37f2b89658d7ceccdd3dd675ac00))
+
+
 ## [4.0.4](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-furnace@4.0.3...solverforge-furnace@4.0.4) (2026-12-09)
 
 
