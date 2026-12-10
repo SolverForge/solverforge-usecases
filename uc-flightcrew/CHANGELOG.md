@@ -1,6 +1,14 @@
 # Changelog
 
 All notable changes to this use case are documented in this file.
+## [0.3.8](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-flightcrew@0.3.7...solverforge-flightcrew@0.3.8) (2026-12-10)
+
+
+### Bug Fixes
+
+* **flightcrew:** target SolverForge 0.32.2 ([0922af5](https://github.com/SolverForge/solverforge-usecases/commit/0922af5a6ce35687f06753b55d0404cf8d1d2508))
+
+
 ## [0.3.7](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-flightcrew@0.3.6...solverforge-flightcrew@0.3.7) (2026-12-09)
 
 

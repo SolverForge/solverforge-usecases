@@ -824,7 +824,7 @@ dependencies = [
 
 [[package]]
 name = "solverforge-flightcrew"
-version = "0.3.7"
+version = "0.3.8"
 dependencies = [
  "axum",
  "parking_lot",
