@@ -1,6 +1,14 @@
 # Changelog
 
 All notable changes to this use case are documented in this file.
+## [3.0.9](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-fsr@3.0.8...solverforge-fsr@3.0.9) (2026-12-10)
+
+
+### Bug Fixes
+
+* **fsr:** target SolverForge 0.32.2 ([fa48638](https://github.com/SolverForge/solverforge-usecases/commit/fa48638ae6fd4344be554e722d015dcf0ee6c8b0))
+
+
 ## [3.0.8](https://github.com/SolverForge/solverforge-usecases/compare/solverforge-fsr@3.0.7...solverforge-fsr@3.0.8) (2026-12-09)
 
 
